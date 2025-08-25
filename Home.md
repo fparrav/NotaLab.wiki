@@ -21,13 +21,13 @@ NotaLab es una aplicación iOS desarrollada en Swift 6 que implementa el cálcul
 
 ## 📋 **Navegación del Wiki**
 
-- [⚙️ **Instalación y Configuración**](./02-Setup-and-Installation) - Configurar el entorno de desarrollo
-- [📖 **Guía de Usuario**](./03-Usage-Guide) - Cómo usar la aplicación
-- [🇨🇱 **Sistema de Calificación Chileno**](./04-Chilean-Grading-System) - Contexto educativo
-- [🏗️ **Arquitectura Técnica**](./05-Technical-Architecture) - Detalles de la implementación
-- [🧩 **Componentes Principales**](./06-Core-Components) - Documentación de componentes
-- [🔧 **Guía de Desarrollo**](./07-Development-Guide) - Para desarrolladores
-- [🧪 **Documentación de Pruebas**](./08-Testing-Documentation) - Tests y validación
+- [⚙️ **Instalación y Configuración**](./Setup-and-Installation) - Configurar el entorno de desarrollo
+- [📖 **Guía de Usuario**](./Usage-Guide) - Cómo usar la aplicación
+- [🇨🇱 **Sistema de Calificación Chileno**](./Chilean-Grading-System) - Contexto educativo
+- [🏗️ **Arquitectura Técnica**](./Technical-Architecture) - Detalles de la implementación
+- [🧩 **Componentes Principales**](./Core-Components) - Documentación de componentes
+- [🔧 **Guía de Desarrollo**](./Development-Guide) - Para desarrolladores
+- [🧪 **Documentación de Pruebas**](./Testing-Documentation) - Tests y validación
 
 ## 🏗️ **Arquitectura del Proyecto**
 
@@ -64,7 +64,7 @@ NotaLab/
 ## 🚀 **Inicio Rápido**
 
 1. **Clonar el repositorio**
-2. **Crear proyecto Xcode** (ver [Instalación](./02-Setup-and-Installation))
+2. **Crear proyecto Xcode** (ver [Instalación](./Setup-and-Installation))
 3. **Copiar archivos Swift** al nuevo proyecto
 4. **Configurar target** a iOS 16+
 5. **Compilar y ejecutar**
