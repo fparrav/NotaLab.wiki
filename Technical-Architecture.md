@@ -87,13 +87,13 @@ struct NotaCalculadora {
 ### **Arquitectura de Estado**
 ```mermaid
 graph TB
-    A[User Input] --> B[ContentView @State]
+    A[User Input] --> B[ContentView State]
     B --> C[NotaCalculadora.calcular]
     C --> D[Business Logic]
     D --> E[Resultado]
     E --> F[ScaleView Display]
     
-    G[OnboardingManager] --> H[@Published State]
+    G[OnboardingManager] --> H[Published State]
     H --> I[WelcomeView/TutorialView]
     
     J[ProfileManager] --> K[UserDefaults]
@@ -104,10 +104,10 @@ graph TB
 
 | Componente | Tipo de Estado | Persistencia |
 |------------|----------------|--------------|
-| ContentView | `@State` | Sesión |
-| OnboardingManager | `@Published` | UserDefaults |
-| ProfileManager | `@Published` | UserDefaults |
-| ScaleView | `@State` | Sesión |
+| ContentView | State | Sesión |
+| OnboardingManager | Published | UserDefaults |
+| ProfileManager | Published | UserDefaults |
+| ScaleView | State | Sesión |
 
 ## 🎨 **Sistema de Diseño**
 
